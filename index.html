@@ -180,38 +180,50 @@
 
       <div class="projetos-mosaico">
 
-        <!-- Projeto em destaque -->
-        <article class="projeto projeto-destaque">
-          <img src="img/projeto-1.jpg" alt="Tela do Baú de Almas, com a busca e os cards dos personagens">
+<!-- Projeto em destaque -->
+<article class="projeto projeto-destaque">
+  <img src="img/bau-catalogo.png" alt="Catálogo do Baú de Almas, com busca, filtros e fichas de personagens no estilo registro de alma">
 
-          <div class="projeto-info">
-            <p class="rotulo">01 / 03 · <span data-en="Featured">Destaque</span></p>
-            <span class="status" data-en="In development">Em desenvolvimento</span>
-            <h3>Baú de Almas</h3>
+  <div class="projeto-info">
+    <p class="rotulo">01 / 03 · <span data-en="Featured">Destaque</span></p>
+    <span class="status" data-en="Live">No ar</span>
+    <h3>Baú de Almas</h3>
 
-            <div class="projeto-mais">
-              <p data-en="Website to store and organize my characters, from free stories to RPG characters with full sheets.">Site para guardar e organizar meus personagens, das histórias livres aos de RPG com ficha completa.</p>
-              <ul class="tecnologias">
-                <li>React</li>
-                <li>Vite</li>
-                <li>JavaScript</li>
-              </ul>
-              <div class="projeto-links">
-                <button type="button" class="abrir-detalhes" data-en="View details">Ver detalhes</button>
-                <a href="https://github.com/stefanycamposofc-oss/bau-de-almas" target="_blank" rel="noopener" data-en="Code on GitHub">Código no GitHub</a>
-              </div>
-            </div>
-          </div>
+    <div class="projeto-mais">
+      <p data-en="Website to create and organize my characters, from stories to RPG, with chapters, images and sheets that calculate the stats on their own.">Site para criar e organizar meus personagens, das histórias ao RPG, com capítulos, imagens e fichas que calculam os atributos sozinhas.</p>
+      <ul class="tecnologias">
+        <li>React</li>
+        <li>Vite</li>
+        <li>Supabase</li>
+        <li>React Router</li>
+      </ul>
+      <div class="projeto-links">
+        <button type="button" class="abrir-detalhes" data-en="View details">Ver detalhes</button>
+        <a href="https://bau-de-almas.vercel.app" target="_blank" rel="noopener" data-en="Visit site (guest access)">Ver site (entre como visitante)</a>
+        <a href="https://github.com/stefanycamposofc-oss/bau-de-almas" target="_blank" rel="noopener" data-en="Code on GitHub">Código no GitHub</a>
+      </div>
+    </div>
+  </div>
 
-          <div class="projeto-detalhes" hidden>
-            <h4 data-en="The idea">A ideia</h4>
-            <p data-en="I create many characters, for stories and for RPG tables like D&D and Ordem Paranormal, and I wanted a single place to keep all of them organized.">Eu crio muitos personagens, para histórias e para mesas de RPG como D&amp;D e Ordem Paranormal, e queria um lugar só para guardar todos eles organizados.</p>
-            <h4 data-en="What is ready">O que já está pronto</h4>
-            <p data-en="The character gallery with search by name and filters by type and RPG system, built with React components and state.">A galeria de personagens com busca por nome e filtros por tipo e sistema de RPG, feita com componentes e estado no React.</p>
-            <h4 data-en="Next steps">Próximos passos</h4>
-            <p data-en="A page for each character divided into chapters, RPG sheets for different systems, and login with cloud storage.">Uma página para cada personagem dividida em capítulos, fichas de RPG de vários sistemas e login com armazenamento na nuvem.</p>
-          </div>
-        </article>
+  <div class="projeto-detalhes" hidden>
+    <h4 data-en="The problem">O problema</h4>
+    <p data-en="I create many characters, for stories and for RPG tables like D&D and Ordem Paranormal, and their information was scattered everywhere.">Eu crio muitos personagens, para histórias e para mesas de RPG como D&amp;D e Ordem Paranormal, e as informações deles ficavam espalhadas.</p>
+
+    <h4 data-en="What I did">O que eu fiz</h4>
+    <p data-en="An animated forest entrance, a catalog with search and filters, a page for each character split into chapters, image upload, and D&D and Ordem Paranormal sheets with automatic calculations. Everything can be edited on the site itself, with login and a database on Supabase.">Uma entrada animada pela floresta, um catálogo com busca e filtros, uma página para cada personagem dividida em capítulos, upload de imagens e fichas de D&amp;D e Ordem Paranormal com cálculos automáticos. Tudo é editável pelo próprio site, com login e banco de dados no Supabase.</p>
+
+    <h4 data-en="What I learned">O que aprendi</h4>
+    <p data-en="Componentizing in React, routes with parameters, authentication and database security rules (each user only sees her own data), flexible data in jsonb, and publishing with environment variables.">Componentizar em React, rotas com parâmetros, autenticação e regras de segurança no banco (cada usuária só acessa os próprios dados), dados flexíveis em jsonb e publicação com variáveis de ambiente.</p>
+
+    <h4 data-en="Screens">Telas</h4>
+    <img src="img/bau-entrada.gif" alt="Entrada animada: caminhada pela floresta até o baú, que destranca e abre" loading="lazy">
+    <img src="img/bau-personagem.png" alt="Página da personagem Azira, com menu de capítulos e galeria" loading="lazy">
+    <img src="img/bau-ficha.png" alt="Ficha de D&D com atributos e perícias calculados automaticamente" loading="lazy">
+    <img src="img/bau-celular.png" alt="Versão para celular da página de uma personagem" loading="lazy">
+
+    <p data-en="The idea, visual identity and art direction are mine. The forest and chest illustrations were generated with AI from my direction and then edited to work in layers.">A ideia, a identidade visual e a direção de arte são minhas. As ilustrações da floresta e do baú foram geradas com IA a partir da minha direção e depois editadas para funcionar em camadas.</p>
+  </div>
+</article>
 
         <article class="projeto">
           <img src="img/projeto-2.jpg" alt="Página inicial deste portfólio, com fundo escuro, detalhes em dourado e a foto de Stefany">
