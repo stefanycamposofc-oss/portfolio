@@ -1,383 +1,750 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio de Stefany Campos, estudante de Engenharia de Software. Projetos, certificados e contato.">
-  <title>Stefany Campos | Portfólio</title>
-  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Stefany Campos, estudante de Engenharia de Software. Projetos, certificados e contato."
+    />
+    <title>Stefany Campos | Portfólio</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500&family=JetBrains+Mono&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a
+        href="#inicio"
+        class="logo"
+        aria-label="Voltar ao início"
+        data-en-label="Back to top"
+      >
+        <img src="img/logo.svg" alt="" />
+      </a>
 
-  <header class="cabecalho">
-    <a href="#inicio" class="logo" aria-label="Voltar ao início" data-en-label="Back to top">
-      <img src="img/logo.svg" alt="">
-    </a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#sobre" data-en="About">Sobre</a></li>
+          <li><a href="#habilidades" data-en="Skills">Habilidades</a></li>
+          <li><a href="#projetos" data-en="Projects">Projetos</a></li>
+          <li>
+            <a href="#certificados" data-en="Certificates">Certificados</a>
+          </li>
+          <li><a href="#contato" data-en="Contact">Contato</a></li>
+        </ul>
+      </nav>
 
-    <nav aria-label="Menu principal">
-      <ul class="menu">
-        <li><a href="#sobre" data-en="About">Sobre</a></li>
-        <li><a href="#habilidades" data-en="Skills">Habilidades</a></li>
-        <li><a href="#projetos" data-en="Projects">Projetos</a></li>
-        <li><a href="#certificados" data-en="Certificates">Certificados</a></li>
-        <li><a href="#contato" data-en="Contact">Contato</a></li>
-      </ul>
-    </nav>
+      <button
+        type="button"
+        class="idioma"
+        role="switch"
+        aria-checked="false"
+        aria-label="Site em inglês"
+        data-en-label="English site"
+      >
+        <span class="idioma-opcao">PT</span>
+        <span class="idioma-opcao">EN</span>
+      </button>
+    </header>
 
-    <button type="button" class="idioma" role="switch" aria-checked="false" aria-label="Site em inglês" data-en-label="English site">
-      <span class="idioma-opcao">PT</span>
-      <span class="idioma-opcao">EN</span>
-    </button>
-  </header>
+    <main>
+      <section id="inicio" class="inicio">
+        <div class="inicio-texto">
+          <p class="rotulo" data-en="Portfolio">Portfólio</p>
+          <h1>Stefany <span class="nome-brilho">Campos</span></h1>
+          <p class="inicio-subtitulo" data-en="Software Engineering Student">
+            Estudante de Engenharia de Software
+          </p>
+          <p
+            class="inicio-descricao"
+            data-en="I like to understand the problem before writing the first line of code, from user research to the database."
+          >
+            Gosto de entender o problema antes de escrever a primeira linha de
+            código, da pesquisa com usuários ao banco de dados.
+          </p>
 
-  <main>
-
-    <section id="inicio" class="inicio">
-      <div class="inicio-texto">
-        <p class="rotulo" data-en="Portfolio">Portfólio</p>
-        <h1>Stefany <span class="nome-brilho">Campos</span></h1>
-        <p class="inicio-subtitulo" data-en="Software Engineering Student">Estudante de Engenharia de Software</p>
-        <p class="inicio-descricao" data-en="I like to understand the problem before writing the first line of code, from user research to the database.">
-          Gosto de entender o problema antes de escrever a primeira linha de código, da pesquisa com usuários ao banco de dados.
-        </p>
-
-        <div class="inicio-botoes">
-          <a href="#projetos" class="botao botao-principal" data-en="View projects">Ver projetos</a>
-          <a href="#contato" class="botao botao-secundario" data-en="Get in touch">Entrar em contato</a>
+          <div class="inicio-botoes">
+            <a
+              href="#projetos"
+              class="botao botao-principal"
+              data-en="View projects"
+              >Ver projetos</a
+            >
+            <a
+              href="#contato"
+              class="botao botao-secundario"
+              data-en="Get in touch"
+              >Entrar em contato</a
+            >
+          </div>
         </div>
-      </div>
 
-      <div class="inicio-foto">
-        <img src="img/foto.jpg" alt="Stefany Campos sorrindo, com fundo escuro">
-      </div>
-    </section>
+        <div class="inicio-foto">
+          <img
+            src="img/foto.jpg"
+            alt="Stefany Campos sorrindo, com fundo escuro"
+          />
+        </div>
+      </section>
 
-    <section id="sobre" class="sobre">
-      <div class="sobre-titulo">
-        <p class="rotulo" data-en="01 — About">01 — Sobre</p>
-        <h2 data-en="About me">Quem sou eu</h2>
-      </div>
+      <section id="sobre" class="sobre">
+        <div class="sobre-titulo">
+          <p class="rotulo" data-en="01 — About">01 — Sobre</p>
+          <h2 data-en="About me">Quem sou eu</h2>
+        </div>
 
-      <div class="sobre-conteudo">
-        <p data-en="I'm Stefany, a Software Engineering student at UDF. I like taking a messy problem and turning it into something that makes sense, whether on a screen, in a database or in code.">
-          Sou a Stefany, estudante de Engenharia de Software no UDF. Gosto de pegar um problema bagunçado e transformar em algo que faça sentido, seja numa tela, num banco de dados ou num código.
-        </p>
-        <p data-en="In college, I found out I enjoy every stage: talking to the people who will use it, designing the solution, organizing the data and writing the code. I still have a lot to learn, and that's exactly what excites me. Now I'm looking for my first internship, a place to learn from people who do this for real, in any area of technology.">
-          Na faculdade, descobri que gosto de todas as etapas: conversar com quem vai usar, desenhar a solução, organizar os dados e escrever o código. Ainda tenho muito a aprender, e é exatamente isso que me anima. Agora busco meu primeiro estágio, um lugar para aprender com quem já faz isso de verdade, em qualquer área da tecnologia.
-        </p>
+        <div class="sobre-conteudo">
+          <p
+            data-en="I'm Stefany, a Software Engineering student at UDF. I like taking a messy problem and turning it into something that makes sense, whether on a screen, in a database or in code."
+          >
+            Sou a Stefany, estudante de Engenharia de Software no UDF. Gosto de
+            pegar um problema bagunçado e transformar em algo que faça sentido,
+            seja numa tela, num banco de dados ou num código.
+          </p>
+          <p
+            data-en="In college, I found out I enjoy every stage: talking to the people who will use it, designing the solution, organizing the data and writing the code. I still have a lot to learn, and that's exactly what excites me. Now I'm looking for my first internship, a place to learn from people who do this for real, in any area of technology."
+          >
+            Na faculdade, descobri que gosto de todas as etapas: conversar com
+            quem vai usar, desenhar a solução, organizar os dados e escrever o
+            código. Ainda tenho muito a aprender, e é exatamente isso que me
+            anima. Agora busco meu primeiro estágio, um lugar para aprender com
+            quem já faz isso de verdade, em qualquer área da tecnologia.
+          </p>
 
-          <a href="arquivos/Curriculo-Stefany-Campos.pdf"
-           class="link-curriculo"
-           data-curriculo-en="arquivos/Resume-Stefany-Campos.pdf"
-           data-en="Download résumé (PDF)"
-           download="Curriculo-Stefany-Campos.pdf">
-          Baixar currículo (PDF)
-        </a>
-      </div>
-    </section>
+          <a
+            href="arquivos/Curriculo-Stefany-Campos.pdf"
+            class="link-curriculo"
+            data-curriculo-en="arquivos/Resume-Stefany-Campos.pdf"
+            data-en="Download résumé (PDF)"
+            download="Curriculo-Stefany-Campos.pdf"
+          >
+            Baixar currículo (PDF)
+          </a>
+        </div>
+      </section>
 
-    <section id="habilidades" class="habilidades">
-      <div class="secao-titulo">
-        <p class="rotulo" data-en="02 — What I do">02 — O que eu faço</p>
-        <h2 data-en="Skills">Habilidades</h2>
-      </div>
+      <section id="habilidades" class="habilidades">
+        <div class="secao-titulo">
+          <p class="rotulo" data-en="02 — What I do">02 — O que eu faço</p>
+          <h2 data-en="Skills">Habilidades</h2>
+        </div>
 
-      <div class="pilares">
-
-        <article class="pilar">
-          <div class="pilar-visual visual-interface" aria-hidden="true">
-            <span class="aa">Aa</span>
-            <svg class="curva" viewBox="0 0 120 80">
-              <path d="M5 72 C 45 72, 60 10, 112 8" fill="none" stroke="#EFE6D8" stroke-width="1.2"/>
-              <rect x="2" y="69" width="6" height="6" fill="none" stroke="#EFE6D8"/>
-              <rect x="109" y="5" width="6" height="6" fill="none" stroke="#EFE6D8"/>
-              <circle cx="62" cy="40" r="3" fill="#C9A96E"/>
-            </svg>
-            <div class="paleta">
-              <span style="background: #6E0F1D"></span>
-              <span style="background: #C9A96E"></span>
-              <span style="background: #EFE6D8"></span>
-              <span style="background: #2B0810"></span>
+        <div class="pilares">
+          <article class="pilar">
+            <div class="pilar-visual visual-interface" aria-hidden="true">
+              <span class="aa">Aa</span>
+              <svg class="curva" viewBox="0 0 120 80">
+                <path
+                  d="M5 72 C 45 72, 60 10, 112 8"
+                  fill="none"
+                  stroke="#EFE6D8"
+                  stroke-width="1.2"
+                />
+                <rect
+                  x="2"
+                  y="69"
+                  width="6"
+                  height="6"
+                  fill="none"
+                  stroke="#EFE6D8"
+                />
+                <rect
+                  x="109"
+                  y="5"
+                  width="6"
+                  height="6"
+                  fill="none"
+                  stroke="#EFE6D8"
+                />
+                <circle cx="62" cy="40" r="3" fill="#C9A96E" />
+              </svg>
+              <div class="paleta">
+                <span style="background: #6e0f1d"></span>
+                <span style="background: #c9a96e"></span>
+                <span style="background: #efe6d8"></span>
+                <span style="background: #2b0810"></span>
+              </div>
+              <p class="pilar-legenda">Cormorant Garamond · 600</p>
             </div>
-            <p class="pilar-legenda">Cormorant Garamond · 600</p>
-          </div>
-          <p class="rotulo" data-en="Pillar 01">Pilar 01</p>
-          <h3>Interface</h3>
-          <p data-en="Responsive and accessible pages, with attention to typography, colors and every detail of the experience.">Páginas responsivas e acessíveis, com atenção a tipografia, cores e cada detalhe da experiência.</p>
-          <ul class="tecnologias">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>React</li>
-          </ul>
-        </article>
+            <p class="rotulo" data-en="Pillar 01">Pilar 01</p>
+            <h3>Interface</h3>
+            <p
+              data-en="Responsive and accessible pages, with attention to typography, colors and every detail of the experience."
+            >
+              Páginas responsivas e acessíveis, com atenção a tipografia, cores
+              e cada detalhe da experiência.
+            </p>
+            <ul class="tecnologias">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>React</li>
+            </ul>
+          </article>
 
-        <article class="pilar">
-          <div class="pilar-visual visual-dados" aria-hidden="true">
-            <svg viewBox="0 0 260 150">
-              <path d="M75 40 L 130 75 L 185 40" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="3 3"/>
-              <path d="M130 75 L 130 112" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="3 3"/>
-              <g font-family="JetBrains Mono, monospace" font-size="9" fill="#EFE6D8">
-                <rect x="20" y="22" width="80" height="34" rx="6" fill="#120A0B" stroke="#C9A96E" stroke-opacity="0.35"/>
-                <text x="60" y="43" text-anchor="middle">LIVROS</text>
-                <rect x="160" y="22" width="80" height="34" rx="6" fill="#120A0B" stroke="#C9A96E" stroke-opacity="0.35"/>
-                <text x="200" y="43" text-anchor="middle">USUÁRIOS</text>
-                <rect x="90" y="108" width="80" height="34" rx="6" fill="#120A0B" stroke="#C9A96E" stroke-opacity="0.35"/>
-                <text x="130" y="129" text-anchor="middle">EMPRÉSTIMOS</text>
-              </g>
-              <rect x="117" y="63" width="26" height="24" rx="5" fill="#6E0F1D" stroke="#C9A96E"/>
-              <text x="130" y="79" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#F5E1A4">1:N</text>
-            </svg>
-            <p class="pilar-legenda">SELECT * FROM livros;</p>
-          </div>
-          <p class="rotulo" data-en="Pillar 02">Pilar 02</p>
-          <h3 data-en="Data">Dados</h3>
-          <p data-en="Modeling and organizing information, from the conceptual diagram to SQL queries.">Modelagem e organização de informações, do diagrama conceitual às consultas em SQL.</p>
-          <ul class="tecnologias">
-            <li>SQL</li>
-            <li>MySQL</li>
-            <li>brModelo</li>
-          </ul>
-        </article>
-
-        <article class="pilar">
-          <div class="pilar-visual visual-codigo" aria-hidden="true">
-            <div class="editor-barra">
-              <span></span><span></span><span></span>
-              <em>script.js</em>
+          <article class="pilar">
+            <div class="pilar-visual visual-dados" aria-hidden="true">
+              <svg viewBox="0 0 260 150">
+                <path
+                  d="M75 40 L 130 75 L 185 40"
+                  fill="none"
+                  stroke="#C9A96E"
+                  stroke-width="1"
+                  stroke-dasharray="3 3"
+                />
+                <path
+                  d="M130 75 L 130 112"
+                  fill="none"
+                  stroke="#C9A96E"
+                  stroke-width="1"
+                  stroke-dasharray="3 3"
+                />
+                <g
+                  font-family="JetBrains Mono, monospace"
+                  font-size="9"
+                  fill="#EFE6D8"
+                >
+                  <rect
+                    x="20"
+                    y="22"
+                    width="80"
+                    height="34"
+                    rx="6"
+                    fill="#120A0B"
+                    stroke="#C9A96E"
+                    stroke-opacity="0.35"
+                  />
+                  <text x="60" y="43" text-anchor="middle">LIVROS</text>
+                  <rect
+                    x="160"
+                    y="22"
+                    width="80"
+                    height="34"
+                    rx="6"
+                    fill="#120A0B"
+                    stroke="#C9A96E"
+                    stroke-opacity="0.35"
+                  />
+                  <text x="200" y="43" text-anchor="middle">USUÁRIOS</text>
+                  <rect
+                    x="90"
+                    y="108"
+                    width="80"
+                    height="34"
+                    rx="6"
+                    fill="#120A0B"
+                    stroke="#C9A96E"
+                    stroke-opacity="0.35"
+                  />
+                  <text x="130" y="129" text-anchor="middle">EMPRÉSTIMOS</text>
+                </g>
+                <rect
+                  x="117"
+                  y="63"
+                  width="26"
+                  height="24"
+                  rx="5"
+                  fill="#6E0F1D"
+                  stroke="#C9A96E"
+                />
+                <text
+                  x="130"
+                  y="79"
+                  text-anchor="middle"
+                  font-family="JetBrains Mono, monospace"
+                  font-size="8"
+                  fill="#F5E1A4"
+                >
+                  1:N
+                </text>
+              </svg>
+              <p class="pilar-legenda">SELECT * FROM livros;</p>
             </div>
-<pre><code><b>const</b> idioma = <i>'pt'</i>;
+            <p class="rotulo" data-en="Pillar 02">Pilar 02</p>
+            <h3 data-en="Data">Dados</h3>
+            <p
+              data-en="Modeling and organizing information, from the conceptual diagram to SQL queries."
+            >
+              Modelagem e organização de informações, do diagrama conceitual às
+              consultas em SQL.
+            </p>
+            <ul class="tecnologias">
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>brModelo</li>
+            </ul>
+          </article>
+
+          <article class="pilar">
+            <div class="pilar-visual visual-codigo" aria-hidden="true">
+              <div class="editor-barra">
+                <span></span><span></span><span></span>
+                <em>script.js</em>
+              </div>
+              <pre><code><b>const</b> idioma = <i>'pt'</i>;
 <b>function</b> <u>aplicarIdioma</u>() {
   botao.<u>setAttribute</u>(
     <i>'aria-checked'</i>, <b>true</b>
   );<span class="cursor">▍</span></code></pre>
-          </div>
-          <p class="rotulo" data-en="Pillar 03">Pilar 03</p>
-          <h3 data-en="Code">Código</h3>
-          <p data-en="Logic and interactivity with JavaScript, and the programming foundation I've been building in college.">Lógica e interatividade com JavaScript, e a base de programação que venho construindo na faculdade.</p>
-          <ul class="tecnologias">
-            <li>JavaScript</li>
-            <li>Python</li>
-            <li>C</li>
-            <li>Git</li>
-          </ul>
-        </article>
+            </div>
+            <p class="rotulo" data-en="Pillar 03">Pilar 03</p>
+            <h3 data-en="Code">Código</h3>
+            <p
+              data-en="Logic and interactivity with JavaScript, and the programming foundation I've been building in college."
+            >
+              Lógica e interatividade com JavaScript, e a base de programação
+              que venho construindo na faculdade.
+            </p>
+            <ul class="tecnologias">
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>C</li>
+              <li>Git</li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-      </div>
-    </section>
+      <section id="projetos" class="projetos">
+        <div class="secao-titulo">
+          <p class="rotulo" data-en="03 — Projects">03 — Projetos</p>
+          <h2 data-en="Selected projects">Projetos selecionados</h2>
+        </div>
 
-    <section id="projetos" class="projetos">
-      <div class="secao-titulo">
-        <p class="rotulo" data-en="03 — Projects">03 — Projetos</p>
-        <h2 data-en="Selected projects">Projetos selecionados</h2>
-      </div>
+        <div class="projetos-mosaico">
+          <!-- Projeto em destaque -->
+          <article class="projeto projeto-destaque">
+            <img
+              src="img/bau-catalogo.png"
+              alt="Catálogo do Baú de Almas, com busca, filtros e fichas de personagens no estilo registro de alma"
+            />
 
-      <div class="projetos-mosaico">
+            <div class="projeto-info">
+              <p class="rotulo">
+                01 / 03 · <span data-en="Featured">Destaque</span>
+              </p>
+              <span class="status" data-en="Live">No ar</span>
+              <h3>Baú de Almas</h3>
 
-<!-- Projeto em destaque -->
-<article class="projeto projeto-destaque">
-  <img src="img/bau-catalogo.png" alt="Catálogo do Baú de Almas, com busca, filtros e fichas de personagens no estilo registro de alma">
-
-  <div class="projeto-info">
-    <p class="rotulo">01 / 03 · <span data-en="Featured">Destaque</span></p>
-    <span class="status" data-en="Live">No ar</span>
-    <h3>Baú de Almas</h3>
-
-    <div class="projeto-mais">
-      <p data-en="Website to create and organize my characters, from stories to RPG, with chapters, images and sheets that calculate the stats on their own.">Site para criar e organizar meus personagens, das histórias ao RPG, com capítulos, imagens e fichas que calculam os atributos sozinhas.</p>
-      <ul class="tecnologias">
-        <li>React</li>
-        <li>Vite</li>
-        <li>Supabase</li>
-        <li>React Router</li>
-      </ul>
-      <div class="projeto-links">
-        <button type="button" class="abrir-detalhes" data-en="View details">Ver detalhes</button>
-        <a href="https://bau-de-almas.vercel.app" target="_blank" rel="noopener" data-en="Visit site (guest access)">Ver site (entre como visitante)</a>
-        <a href="https://github.com/stefanycamposofc-oss/bau-de-almas" target="_blank" rel="noopener" data-en="Code on GitHub">Código no GitHub</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="projeto-detalhes" hidden>
-    <h4 data-en="The problem">O problema</h4>
-    <p data-en="I create many characters, for stories and for RPG tables like D&D and Ordem Paranormal, and their information was scattered everywhere.">Eu crio muitos personagens, para histórias e para mesas de RPG como D&amp;D e Ordem Paranormal, e as informações deles ficavam espalhadas.</p>
-
-    <h4 data-en="What I did">O que eu fiz</h4>
-    <p data-en="An animated forest entrance, a catalog with search and filters, a page for each character split into chapters, image upload, and D&D and Ordem Paranormal sheets with automatic calculations. Everything can be edited on the site itself, with login and a database on Supabase.">Uma entrada animada pela floresta, um catálogo com busca e filtros, uma página para cada personagem dividida em capítulos, upload de imagens e fichas de D&amp;D e Ordem Paranormal com cálculos automáticos. Tudo é editável pelo próprio site, com login e banco de dados no Supabase.</p>
-
-    <h4 data-en="What I learned">O que aprendi</h4>
-    <p data-en="Componentizing in React, routes with parameters, authentication and database security rules (each user only sees her own data), flexible data in jsonb, and publishing with environment variables.">Componentizar em React, rotas com parâmetros, autenticação e regras de segurança no banco (cada usuária só acessa os próprios dados), dados flexíveis em jsonb e publicação com variáveis de ambiente.</p>
-
-    <h4 data-en="Screens">Telas</h4>
-    <img src="img/bau-entrada.gif" alt="Entrada animada: caminhada pela floresta até o baú, que destranca e abre" loading="lazy">
-    <img src="img/bau-personagem.png" alt="Página da personagem Azira, com menu de capítulos e galeria" loading="lazy">
-    <img src="img/bau-ficha.png" alt="Ficha de D&D com atributos e perícias calculados automaticamente" loading="lazy">
-    <img src="img/bau-celular.png" alt="Versão para celular da página de uma personagem" loading="lazy">
-
-    <p data-en="The idea, visual identity and art direction are mine. The forest and chest illustrations were generated with AI from my direction and then edited to work in layers.">A ideia, a identidade visual e a direção de arte são minhas. As ilustrações da floresta e do baú foram geradas com IA a partir da minha direção e depois editadas para funcionar em camadas.</p>
-  </div>
-</article>
-
-        <article class="projeto">
-          <img src="img/projeto-2.jpg" alt="Página inicial deste portfólio, com fundo escuro, detalhes em dourado e a foto de Stefany">
-
-          <div class="projeto-info">
-            <p class="rotulo">02 / 03</p>
-            <h3 data-en="This portfolio">Este portfólio</h3>
-
-            <div class="projeto-mais">
-              <p data-en="Personal website built from scratch, without frameworks, with PT/EN translation and a responsive layout.">Site pessoal construído do zero, sem frameworks, com tradução PT/EN e layout responsivo.</p>
-              <ul class="tecnologias">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Git</li>
-              </ul>
-              <div class="projeto-links">
-                <button type="button" class="abrir-detalhes" data-en="View details">Ver detalhes</button>
-                <a href="https://github.com/stefanycamposofc-oss/portfolio" target="_blank" rel="noopener" data-en="Code on GitHub">Código no GitHub</a>
+              <div class="projeto-mais">
+                <p
+                  data-en="Website to create and organize my characters, from stories to RPG, with chapters, images and sheets that calculate the stats on their own."
+                >
+                  Site para criar e organizar meus personagens, das histórias ao
+                  RPG, com capítulos, imagens e fichas que calculam os atributos
+                  sozinhas.
+                </p>
+                <ul class="tecnologias">
+                  <li>React</li>
+                  <li>Vite</li>
+                  <li>Supabase</li>
+                  <li>React Router</li>
+                </ul>
+                <div class="projeto-links">
+                  <button
+                    type="button"
+                    class="abrir-detalhes"
+                    data-en="View details"
+                  >
+                    Ver detalhes
+                  </button>
+                  <a
+                    href="https://bau-de-almas.vercel.app"
+                    target="_blank"
+                    rel="noopener"
+                    data-en="Visit site (guest access)"
+                    >Ver site (entre como visitante)</a
+                  >
+                  <a
+                    href="https://github.com/stefanycamposofc-oss/bau-de-almas"
+                    target="_blank"
+                    rel="noopener"
+                    data-en="Code on GitHub"
+                    >Código no GitHub</a
+                  >
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="projeto-detalhes" hidden>
-            <h4 data-en="The problem">O problema</h4>
-            <p data-en="I wanted a portfolio that looked like me and that I could explain line by line, instead of a ready-made template.">Eu queria um portfólio com a minha cara e que eu conseguisse explicar linha por linha, em vez de usar um modelo pronto.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <p data-en="I wrote all the code: semantic HTML, CSS with Flexbox, Grid and media queries, and JavaScript for the modal, the translation, the animations and the copy email button.">Escrevi todo o código: HTML semântico, CSS com Flexbox, Grid e media queries, e JavaScript para o modal, a tradução, as animações e o botão de copiar e-mail.</p>
-            <h4 data-en="What I learned">O que aprendi</h4>
-            <p data-en="To organize a project with Git from the start and to think about accessibility in every detail, from keyboard navigation to screen readers.">A organizar um projeto com Git desde o início e a pensar em acessibilidade em cada detalhe, da navegação por teclado aos leitores de tela.</p>
-          </div>
-        </article>
+            <div class="projeto-detalhes" hidden>
+              <h4 data-en="The problem">O problema</h4>
+              <p
+                data-en="I create many characters, for stories and for RPG tables like D&D and Ordem Paranormal, and their information was scattered everywhere."
+              >
+                Eu crio muitos personagens, para histórias e para mesas de RPG
+                como D&amp;D e Ordem Paranormal, e as informações deles ficavam
+                espalhadas.
+              </p>
 
-        <article class="projeto">
-          <img src="img/projeto-3.jpg" alt="Tela do Ukiyo, com um ambiente real para estudar e relaxar">
+              <h4 data-en="What I did">O que eu fiz</h4>
+              <p
+                data-en="An animated forest entrance, a catalog with search and filters, a page for each character split into chapters, image upload, and D&D and Ordem Paranormal sheets with automatic calculations. Everything can be edited on the site itself, with login and a database on Supabase."
+              >
+                Uma entrada animada pela floresta, um catálogo com busca e
+                filtros, uma página para cada personagem dividida em capítulos,
+                upload de imagens e fichas de D&amp;D e Ordem Paranormal com
+                cálculos automáticos. Tudo é editável pelo próprio site, com
+                login e banco de dados no Supabase.
+              </p>
 
-          <div class="projeto-info">
-            <p class="rotulo">03 / 03</p>
-            <span class="status" data-en="In development">Em desenvolvimento</span>
-            <h3>Ukiyo</h3>
+              <h4 data-en="What I learned">O que aprendi</h4>
+              <p
+                data-en="Componentizing in React, routes with parameters, authentication and database security rules (each user only sees her own data), flexible data in jsonb, and publishing with environment variables."
+              >
+                Componentizar em React, rotas com parâmetros, autenticação e
+                regras de segurança no banco (cada usuária só acessa os próprios
+                dados), dados flexíveis em jsonb e publicação com variáveis de
+                ambiente.
+              </p>
 
-            <div class="projeto-mais">
-              <p data-en="Website to study and relax in real places, like a train or a café, with real weather and time.">Site para estudar e relaxar em lugares reais, como um trem ou um café, com o clima e a hora de verdade.</p>
-              <ul class="tecnologias">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li data-en="Weather API">API de clima</li>
-              </ul>
-              <div class="projeto-links">
-                <button type="button" class="abrir-detalhes" data-en="View details">Ver detalhes</button>
+              <h4 data-en="Screens">Telas</h4>
+              <img
+                src="img/bau-entrada.gif"
+                alt="Entrada animada: caminhada pela floresta até o baú, que destranca e abre"
+                loading="lazy"
+              />
+              <img
+                src="img/bau-personagem.png"
+                alt="Página da personagem Azira, com menu de capítulos e galeria"
+                loading="lazy"
+              />
+              <img
+                src="img/bau-ficha.png"
+                alt="Ficha de D&D com atributos e perícias calculados automaticamente"
+                loading="lazy"
+              />
+              <img
+                src="img/bau-celular.png"
+                alt="Versão para celular da página de uma personagem"
+                loading="lazy"
+              />
+
+              <p
+                data-en="The idea, visual identity and art direction are mine. The forest and chest illustrations were generated with AI from my direction and then edited to work in layers."
+              >
+                A ideia, a identidade visual e a direção de arte são minhas. As
+                ilustrações da floresta e do baú foram geradas com IA a partir
+                da minha direção e depois editadas para funcionar em camadas.
+              </p>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <img
+              src="img/projeto-2.jpg"
+              alt="Página inicial deste portfólio, com fundo escuro, detalhes em dourado e a foto de Stefany"
+            />
+
+            <div class="projeto-info">
+              <p class="rotulo">02 / 03</p>
+              <h3 data-en="This portfolio">Este portfólio</h3>
+
+              <div class="projeto-mais">
+                <p
+                  data-en="Personal website built from scratch, without frameworks, with PT/EN translation and a responsive layout."
+                >
+                  Site pessoal construído do zero, sem frameworks, com tradução
+                  PT/EN e layout responsivo.
+                </p>
+                <ul class="tecnologias">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Git</li>
+                </ul>
+                <div class="projeto-links">
+                  <button
+                    type="button"
+                    class="abrir-detalhes"
+                    data-en="View details"
+                  >
+                    Ver detalhes
+                  </button>
+                  <a
+                    href="https://github.com/stefanycamposofc-oss/portfolio"
+                    target="_blank"
+                    rel="noopener"
+                    data-en="Code on GitHub"
+                    >Código no GitHub</a
+                  >
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="projeto-detalhes" hidden>
-            <h4 data-en="The idea">A ideia</h4>
-            <p data-en="To create a calm space that helps you stay focused while studying and relax during breaks.">Criar um espaço tranquilo que ajude a manter o foco nos estudos e a relaxar nas pausas.</p>
-            <h4 data-en="How it works">Como funciona</h4>
-            <p data-en="Real videos of places as the scenery, with an illustrated cat for company. The weather can follow the real time and weather of the place or be chosen by you.">Vídeos reais de lugares como cenário, com um gatinho ilustrado fazendo companhia. O clima pode seguir a hora e o tempo reais do lugar ou ser escolhido por você.</p>
-            <h4 data-en="Next steps">Próximos passos</h4>
-            <p data-en="Connect the weather API, finish the environments and publish the site.">Conectar a API de clima, finalizar os ambientes e publicar o site.</p>
-          </div>
-        </article>
+            <div class="projeto-detalhes" hidden>
+              <h4 data-en="The problem">O problema</h4>
+              <p
+                data-en="I wanted a portfolio that looked like me and that I could explain line by line, instead of a ready-made template."
+              >
+                Eu queria um portfólio com a minha cara e que eu conseguisse
+                explicar linha por linha, em vez de usar um modelo pronto.
+              </p>
+              <h4 data-en="What I did">O que eu fiz</h4>
+              <p
+                data-en="I wrote all the code: semantic HTML, CSS with Flexbox, Grid and media queries, and JavaScript for the modal, the translation, the animations and the copy email button."
+              >
+                Escrevi todo o código: HTML semântico, CSS com Flexbox, Grid e
+                media queries, e JavaScript para o modal, a tradução, as
+                animações e o botão de copiar e-mail.
+              </p>
+              <h4 data-en="What I learned">O que aprendi</h4>
+              <p
+                data-en="To organize a project with Git from the start and to think about accessibility in every detail, from keyboard navigation to screen readers."
+              >
+                A organizar um projeto com Git desde o início e a pensar em
+                acessibilidade em cada detalhe, da navegação por teclado aos
+                leitores de tela.
+              </p>
+            </div>
+          </article>
 
-      </div>
-    </section>
+          <article class="projeto">
+            <img
+              src="img/fatima-card.jpg"
+              alt="Página inicial do site Fátima Dantas Imóveis, com a foto da corretora e o título Eu sou a Fátima"
+            />
 
-    <section id="certificados" class="certificados">
-      <div class="secao-titulo">
-        <p class="rotulo" data-en="04 — Certificates">04 — Certificados</p>
-        <h2 data-en="Certificates">Certificados</h2>
-      </div>
+            <div class="projeto-info">
+              <p class="rotulo">
+                03 / 03 · <span data-en="Real client">Cliente real</span>
+              </p>
+              <span class="status" data-en="Live">No ar</span>
+              <h3>Fátima Dantas Imóveis</h3>
 
-      <div class="trilho-controles">
-        <button type="button" class="trilho-anterior" aria-label="Certificado anterior" data-en-label="Previous certificate">←</button>
-        <button type="button" class="trilho-proximo" aria-label="Próximo certificado" data-en-label="Next certificate">→</button>
-      </div>
+              <div class="projeto-mais">
+                <p
+                  data-en="Website and client management system for a real estate agent, with a property catalog managed through a panel and a private client area."
+                >
+                  Site e sistema de gestão de clientes para uma corretora de
+                  imóveis, com catálogo gerenciado por painel e área privada de
+                  clientes.
+                </p>
+                <ul class="tecnologias">
+                  <li>Tailwind</li>
+                  <li>JavaScript</li>
+                  <li>Sanity</li>
+                  <li>Vercel</li>
+                </ul>
+                <div class="projeto-links">
+                  <button
+                    type="button"
+                    class="abrir-detalhes"
+                    data-en="View details"
+                  >
+                    Ver detalhes
+                  </button>
+                  <a
+                    href="https://www.fatimadantasimoveis.com.br"
+                    target="_blank"
+                    rel="noopener"
+                    data-en="Visit site"
+                    >Ver site</a
+                  >
+                  <a
+                    href="https://github.com/stefanycamposofc-oss/fatima-dantas-imoveis"
+                    target="_blank"
+                    rel="noopener"
+                    data-en="Code on GitHub"
+                    >Código no GitHub</a
+                  >
+                </div>
+              </div>
+            </div>
 
-      <div class="trilho">
-        <article class="certificado">
-          <button type="button" class="abrir-certificado">
-            <img src="img/certificado-1.jpg" alt="Certificado de capacitação em Lógica de Programação, emitido pela Escola do Futuro do Estado de Goiás">
-            <h3 data-en="Programming Logic Course">Curso Lógica de Programação</h3>
-            <p>Escola do Futuro de Goiás-EFG · 2026</p>
+            <div class="projeto-detalhes" hidden>
+              <h4 data-en="The problem">O problema</h4>
+              <p
+                data-en="A real estate agent with 17 years in the market promoted her work only through WhatsApp and Instagram, and received client lists on paper."
+              >
+                Uma corretora com 17 anos de mercado divulgava o trabalho só
+                pelo WhatsApp e pelo Instagram, e recebia listas de clientes no
+                papel.
+              </p>
+
+              <h4 data-en="What I did">O que eu fiz</h4>
+              <p
+                data-en="A website with a property catalog and filters, a page for each property and a contact form. She registers properties and photos herself in Sanity Studio, without touching code. I also built a private client panel: she pastes the list, the system separates names and phones, validates the numbers and tracks each client from first contact to closing, synced between phone and computer."
+              >
+                Um site com catálogo de imóveis e filtros, página de cada imóvel
+                e formulário de contato. Ela mesma cadastra imóveis e fotos pelo
+                Sanity Studio, sem mexer em código. Também criei um painel
+                privado de clientes: ela cola a lista, o sistema separa nomes e
+                telefones, confere os números e acompanha cada cliente do
+                primeiro contato ao fechamento, sincronizado entre celular e
+                computador.
+              </p>
+
+              <h4 data-en="What I learned">O que aprendi</h4>
+              <p
+                data-en="To build for someone who isn't technical, to separate public and private data, to keep secrets out of the code with a serverless function and environment variables, to protect against XSS and to publish with my own domain."
+              >
+                A construir para quem não é da área, separar dados públicos e
+                privados, manter segredos fora do código com uma função
+                serverless e variáveis de ambiente, proteger contra XSS e
+                publicar com domínio próprio.
+              </p>
+
+              <h4 data-en="Screens">Telas</h4>
+              <img
+                src="img/fatima-inicio.jpg"
+                alt="Página inicial do site, com a apresentação da corretora"
+                loading="lazy"
+              />
+              <img
+                src="img/fatima-painel.jpg"
+                alt="Painel de clientes com contatos de exemplo, filtros por etapa e um número sinalizado em vermelho"
+                loading="lazy"
+              />
+              <p data-en="The client panel image uses fictional contacts.">
+                A imagem do painel usa contatos fictícios.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certificados" class="certificados">
+        <div class="secao-titulo">
+          <p class="rotulo" data-en="04 — Certificates">04 — Certificados</p>
+          <h2 data-en="Certificates">Certificados</h2>
+        </div>
+
+        <div class="trilho-controles">
+          <button
+            type="button"
+            class="trilho-anterior"
+            aria-label="Certificado anterior"
+            data-en-label="Previous certificate"
+          >
+            ←
           </button>
-        </article>
-      </div>
-    </section>
+          <button
+            type="button"
+            class="trilho-proximo"
+            aria-label="Próximo certificado"
+            data-en-label="Next certificate"
+          >
+            →
+          </button>
+        </div>
 
-    <section id="contato" class="contato contato-grade">
+        <div class="trilho">
+          <article class="certificado">
+            <button type="button" class="abrir-certificado">
+              <img
+                src="img/certificado-1.jpg"
+                alt="Certificado de capacitação em Lógica de Programação, emitido pela Escola do Futuro do Estado de Goiás"
+              />
+              <h3 data-en="Programming Logic Course">
+                Curso Lógica de Programação
+              </h3>
+              <p>Escola do Futuro de Goiás-EFG · 2026</p>
+            </button>
+          </article>
+        </div>
+      </section>
 
-      <div class="contato-principal">
-        <p class="rotulo" data-en="05 — Contact">05 — Contato</p>
-        <h2>
-          <span data-en="Shall we build">Vamos construir</span>
-          <span data-en="something">algo</span>
-          <span class="contorno" data-en="together?">juntos?</span>
-        </h2>
-        <p class="contato-texto" data-en="I'm looking for my first internship. If you have an opportunity, a project or just want to exchange ideas, send me a message.">
-          Estou em busca do meu primeiro estágio. Se você tem uma oportunidade, um projeto ou só quer trocar uma ideia, me escreva.
-        </p>
+      <section id="contato" class="contato contato-grade">
+        <div class="contato-principal">
+          <p class="rotulo" data-en="05 — Contact">05 — Contato</p>
+          <h2>
+            <span data-en="Shall we build">Vamos construir</span>
+            <span data-en="something">algo</span>
+            <span class="contorno" data-en="together?">juntos?</span>
+          </h2>
+          <p
+            class="contato-texto"
+            data-en="I'm looking for my first internship. If you have an opportunity, a project or just want to exchange ideas, send me a message."
+          >
+            Estou em busca do meu primeiro estágio. Se você tem uma
+            oportunidade, um projeto ou só quer trocar uma ideia, me escreva.
+          </p>
 
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=stefany.camposofc@gmail.com"
-           class="copiar-email"
-           target="_blank"
-           rel="noopener">
-          stefany.camposofc@gmail.com
-        </a>
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=stefany.camposofc@gmail.com"
+            class="copiar-email"
+            target="_blank"
+            rel="noopener"
+          >
+            stefany.camposofc@gmail.com
+          </a>
 
-        <ul class="contato-links">
-          <li><a href="mailto:stefany.camposofc@gmail.com" data-en="Send email">Enviar e-mail</a></li>
-          <li><a href="https://www.linkedin.com/in/stefany--campos/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/stefanycamposofc-oss" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
-      </div>
+          <ul class="contato-links">
+            <li>
+              <a href="mailto:stefany.camposofc@gmail.com" data-en="Send email"
+                >Enviar e-mail</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/stefany--campos/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/stefanycamposofc-oss"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+          </ul>
+        </div>
 
-      <aside class="contato-info">
-        <p class="rotulo" data-en="Information">Informações</p>
-        <dl>
-          <div>
-            <dt data-en="Email">E-mail</dt>
-            <dd>stefany.camposofc@gmail.com</dd>
-          </div>
-          <div>
-            <dt data-en="Location">Localização</dt>
-            <dd>Brasília/DF · Valparaíso/GO</dd>
-          </div>
-          <div>
-            <dt data-en="Looking for">Busco</dt>
-            <dd data-en="Opportunities in technology">Oportunidades em tecnologia</dd>
-          </div>
-          <div>
-            <dt data-en="Availability">Disponibilidade</dt>
-            <dd data-en="Full-time">Integral</dd>
-          </div>
-        </dl>
-      </aside>
+        <aside class="contato-info">
+          <p class="rotulo" data-en="Information">Informações</p>
+          <dl>
+            <div>
+              <dt data-en="Email">E-mail</dt>
+              <dd>stefany.camposofc@gmail.com</dd>
+            </div>
+            <div>
+              <dt data-en="Location">Localização</dt>
+              <dd>Brasília/DF · Valparaíso/GO</dd>
+            </div>
+            <div>
+              <dt data-en="Looking for">Busco</dt>
+              <dd data-en="Opportunities in technology">
+                Oportunidades em tecnologia
+              </dd>
+            </div>
+            <div>
+              <dt data-en="Availability">Disponibilidade</dt>
+              <dd data-en="Full-time">Integral</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+    </main>
 
-    </section>
+    <footer class="rodape">
+      <p>© 2026 Stefany Campos</p>
+      <a href="#inicio" class="voltar-topo" data-en="Back to top ↑"
+        >Voltar ao topo ↑</a
+      >
+    </footer>
 
-  </main>
-
-  <footer class="rodape">
-    <p>© 2026 Stefany Campos</p>
-    <a href="#inicio" class="voltar-topo" data-en="Back to top ↑">Voltar ao topo ↑</a>
-  </footer>
-
-  <dialog id="modal" class="modal">
-    <button type="button" class="modal-fechar" aria-label="Fechar" data-en-label="Close">×</button>
-    <div class="modal-conteudo">
-
-    </div>
-  </dialog>
-
-</body>
+    <dialog id="modal" class="modal">
+      <button
+        type="button"
+        class="modal-fechar"
+        aria-label="Fechar"
+        data-en-label="Close"
+      >
+        ×
+      </button>
+      <div class="modal-conteudo"></div>
+    </dialog>
+  </body>
 </html>
